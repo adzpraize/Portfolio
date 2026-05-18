@@ -1,0 +1,19 @@
+# Basic Security Headers for Development
+
+# Prevent MIME type sniffing
+Header set X-Content-Type-Options nosniff
+
+# Prevent clickjacking
+Header set X-Frame-Options DENY
+
+# Enable XSS protection
+Header set X-XSS-Protection "1; mode=block"
+
+# Content Security Policy (strict, no unsafe-inline)
+Header set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self';"
+
+# Referrer Policy
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+# Feature Policy (restrict features)
+Header set Feature-Policy "camera=(), microphone=(), geolocation=()"

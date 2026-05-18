@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Design Portfolio</title>
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+     <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button id="theme-toggle" aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="portfolio">
+        <h2>My Work</h2>
+
+        <!-- Search and Filter Controls -->
+        <div class="portfolio-controls">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search projects..." aria-label="Search portfolio projects">
+                <button id="clear-search" aria-label="Clear search">×</button>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="illustration">Illustration</button>
+                <button class="filter-btn" data-filter="digital">Digital Art</button>
+                <button class="filter-btn" data-filter="print">Print Design</button>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <div class="project-item" data-category="branding" data-title="Mamilo & Yusuf Branding">
+                <img src="./images/Mamilo & Yusuf 2.jpg" alt="Mamilo & Yusuf Branding" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Mamilo & Yusuf Branding</h3>
+                    <p>Brand identity design</p>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="illustration" data-title="Portrait Illustration">
+                <img src="./images/josh2.jpg" alt="Portrait Illustration" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Portrait Illustration</h3>
+                    <p>Character design and illustration</p>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="print" data-title="Setma Final Design">
+                <img src="./images/Setma final.jpg" alt="Setma Final Design" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Setma Final Design</h3>
+                    <p>Print media design</p>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="digital" data-title="Church Event Design">
+                <img src="./images/Try to go church.jpg" alt="Church Event Design" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Church Event Design</h3>
+                    <p>Digital promotional design</p>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="digital" data-title="Facebook Live Graphics">
+                <img src="./images/Facebook live.jpg" alt="Facebook Live Graphics" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Facebook Live Graphics</h3>
+                    <p>Social media graphics</p>
+                </div>
+            </div>
+
+            <div class="project-item" data-category="branding" data-title="Mamilo & Yusuf Logo">
+                <img src="./images/Mamilo& yusuf.jpg" alt="Mamilo & Yusuf Logo" loading="lazy">
+                <div class="project-overlay">
+                    <h3>Mamilo & Yusuf Logo</h3>
+                    <p>Logo design and branding</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="no-results" class="no-results" style="display: none;">
+            <p>No projects found matching your search.</p>
+            <button id="clear-filters">Clear all filters</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Graphic Design Portfolio. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
